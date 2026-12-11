@@ -4,6 +4,7 @@ import heroLoop from '@/assets/hero-loop.webm'
 import { games } from '@/data/games'
 import { assetPacks } from '@/data/assetPacks'
 import { ScreenshotCarousel } from '@/components/ScreenshotCarousel'
+import { CardCarousel } from '@/components/CardCarousel'
 import { FangRule } from '@/components/FangRule'
 import { useScrollReveals, usePointerParallax } from '@/lib/motion'
 
@@ -40,6 +41,10 @@ function Home() {
   // of the games section; the shelf below lists the rest.
   const featuredGames = games.filter((g) => g.featured && g.screenshots?.length)
   const shelf = games.filter((g) => !featuredGames.includes(g))
+  // One spotlight at a time, picked from a row of tabs, so the section stays
+  // one screen tall however many games are featured.
+  const [featuredIndex, setFeaturedIndex] = useState(0)
+  const spotlight = featuredGames[Math.min(featuredIndex, featuredGames.length - 1)]
 
   // The hero clip is fetched only after the page has already painted, so a
   // 1.4MB video never competes with critical resources for bandwidth or
@@ -195,12 +200,43 @@ function Home() {
             </h2>
           </header>
 
-          {featuredGames.map((game) => {
+          {featuredGames.length > 1 && (
+            <div role="tablist" aria-label="Featured games" className="reveal mb-8 flex flex-wrap gap-3">
+              {featuredGames.map((g, i) => {
+                const on = g === spotlight
+                return (
+                  <button
+                    key={g.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={on}
+                    onClick={() => setFeaturedIndex(i)}
+                    onKeyDown={(e) => {
+                      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
+                      e.preventDefault()
+                      const n = featuredGames.length
+                      setFeaturedIndex((i + (e.key === 'ArrowRight' ? 1 : n - 1)) % n)
+                    }}
+                    className={`facet-sm flex items-center gap-3 border py-2 pr-5 pl-2 font-display text-sm tracking-[0.16em] uppercase transition-colors duration-300 ${
+                      on ? 'border-tan/60 bg-bone/8 text-bone' : 'border-bone/12 text-ash hover:border-bone/30 hover:text-bone'
+                    }`}
+                  >
+                    <img src={g.icon} alt="" width={36} height={36} className="facet-sm h-9 w-9 object-cover" />
+                    {g.name}
+                  </button>
+                )
+              })}
+            </div>
+          )}
+
+          {spotlight && [spotlight].map((game) => {
             const isReleased = game.status === 'released' && game.storeUrl
             return (
               <article
                 key={game.id}
-                className="reveal mb-20 grid gap-10 lg:grid-cols-[1.45fr_1fr] lg:items-start"
+                role="tabpanel"
+                aria-label={game.name}
+                className="spotlight-in mb-20 grid gap-10 lg:grid-cols-[1.45fr_1fr] lg:items-start"
               >
                 <ScreenshotCarousel
                   shots={game.screenshots ?? []}
@@ -288,7 +324,8 @@ function Home() {
             )
           })}
 
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="reveal">
+          <CardCarousel label="More games">
             {shelf.map((game) => {
               const isUpcoming = game.status === 'upcoming'
               const Card = (
@@ -338,24 +375,22 @@ function Home() {
                 </article>
               )
 
-              return (
-                <li key={game.id} className="reveal">
-                  {isUpcoming || !game.storeUrl ? (
-                    Card
-                  ) : (
-                    <a
-                      href={game.storeUrl}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="block h-full"
-                    >
-                      {Card}
-                    </a>
-                  )}
-                </li>
+              return isUpcoming || !game.storeUrl ? (
+                <div key={game.id} className="h-full">{Card}</div>
+              ) : (
+                <a
+                  key={game.id}
+                  href={game.storeUrl}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="block h-full"
+                >
+                  {Card}
+                </a>
               )
             })}
-          </ul>
+          </CardCarousel>
+          </div>
         </div>
       </section>
 
