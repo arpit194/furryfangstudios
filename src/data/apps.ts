@@ -1,3 +1,5 @@
+import dhaaraThumb from '../assets/dhaara-icon.webp'
+import dhaaraPolicyMd from '../privacy-policies/dhaara.md?raw'
 import zeroBrakeThumb from '../assets/zerobrake-icon.webp'
 import zeroBrakePolicyMd from '../privacy-policies/zerobrake.md?raw'
 import tinytrialsThumb from '../assets/tinytrials-thumb.png'
@@ -23,6 +25,20 @@ export interface AppInfo {
 }
 
 export const apps: Record<string, AppInfo> = {
+  dhaara: {
+    id: 'dhaara',
+    name: 'Dhaara',
+    platform: 'Android',
+    thumbnail: dhaaraThumb,
+    policyUpdated: 'December 11, 2026',
+    policyGlance: [
+      { label: 'No accounts', detail: "You don't sign up or log in — nothing to link to your identity." },
+      { label: 'Progress stays on your phone', detail: 'Your river, coins, upgrades and settings live on your device only.' },
+      { label: 'No analytics', detail: 'The game itself collects nothing: no stats, no crash reports.' },
+      { label: 'Ads via Google AdMob', detail: 'Standard ad-serving data, with consent options where the law requires them.' },
+    ],
+    policyMarkdown: dhaaraPolicyMd,
+  },
   zerobrake: {
     id: 'zerobrake',
     name: 'Zero Brake',
