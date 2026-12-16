@@ -1,4 +1,8 @@
 import type { Screenshot } from './assetPacks'
+import hiddenBlocksIcon from '@/assets/hiddenblocks-icon.webp'
+import hbTitle from '@/assets/games/hiddenblocks/01-title-and-levels.webp'
+import hbPlace from '@/assets/games/hiddenblocks/02-place-pieces.webp'
+import hbTopView from '@/assets/games/hiddenblocks/03-top-view-and-hints.webp'
 import dhaaraIcon from '@/assets/dhaara-icon.webp'
 import dhFeature from '@/assets/games/dhaara/01-feature.webp'
 import dhBeforeScoopSell from '@/assets/games/dhaara/02-before-scoop-sell.webp'
@@ -39,10 +43,41 @@ export interface GameInfo {
 }
 
 /** The games on the home page. Order here is deliberate, not alphabetical or
- *  by release date: Dhaara and Zero Brake (the newest releases)
+ *  by release date: Hidden Blocks, Dhaara and Zero Brake (the newest releases)
  *  are featured (the spotlights above the shelf), then Tiny Trials leads the
  *  shelf as the current flagship, then the two older live games follow. */
 export const games: GameInfo[] = [
+  {
+    id: 'hiddenblocks',
+    name: 'Hidden Blocks',
+    tagline:
+      'A calm black-and-white block puzzle: drag, rotate and snap wooden blocks into the tray until the board matches the hidden pattern.',
+    platform: 'Android',
+    icon: hiddenBlocksIcon,
+    status: 'released',
+    storeUrl: 'https://play.google.com/store/apps/details?id=com.furryfangstudios.HiddenBlocks',
+    featured: true,
+    subtitle: 'Find the hidden shape.',
+    description:
+      'Every level gives you a clean geometric target pattern and a set of matte black and ivory wooden blocks. Drag, rotate and snap every piece into the wooden tray until the board matches the hidden pattern, with no overlaps and no guesswork, just satisfying "aha!" moments. Easy to learn in seconds, surprisingly tricky to master.',
+    stats: [
+      { value: '118', label: 'Handcrafted puzzles' },
+      { value: '100%', label: 'Offline' },
+    ],
+    highlights: [
+      'Levels build smoothly from quick warm-ups to real head-scratchers',
+      'Warm wooden trays, crisp 3D matte blocks and smooth snapping',
+      'No timers, no move limits, no pressure: play at your own pace',
+      'Hints for when a layout has you stuck',
+      'Tutorial and language options',
+      'Plays fully offline',
+    ],
+    screenshots: [
+      { src: hbTitle, alt: 'Hidden Blocks: the title screen with 118 levels, and a level with the wooden tray ready' },
+      { src: hbPlace, alt: 'Rotating and stacking 3D blocks into the wooden tray to match the target pattern' },
+      { src: hbTopView, alt: 'Only the top view counts: the target pattern and the pieces in the tray' },
+    ],
+  },
   {
     id: 'dhaara',
     name: 'Dhaara',

@@ -272,7 +272,10 @@ function Home() {
                   </p>
 
                   {game.stats && (
-                    <dl className="mt-8 grid grid-cols-3 border-y border-bone/12">
+                    <dl
+                      className="mt-8 grid border-y border-bone/12"
+                      style={{ gridTemplateColumns: `repeat(${game.stats.length}, minmax(0, 1fr))` }}
+                    >
                       {game.stats.map((stat) => (
                         <div key={stat.label} className="py-4">
                           <dt className="font-display text-[0.65rem] tracking-[0.2em] text-ash uppercase">

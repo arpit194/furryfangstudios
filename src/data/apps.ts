@@ -1,3 +1,5 @@
+import hiddenBlocksThumb from '../assets/hiddenblocks-icon.webp'
+import hiddenBlocksPolicyMd from '../privacy-policies/hiddenblocks.md?raw'
 import dhaaraThumb from '../assets/dhaara-icon.webp'
 import dhaaraPolicyMd from '../privacy-policies/dhaara.md?raw'
 import zeroBrakeThumb from '../assets/zerobrake-icon.webp'
@@ -25,6 +27,20 @@ export interface AppInfo {
 }
 
 export const apps: Record<string, AppInfo> = {
+  hiddenblocks: {
+    id: 'hiddenblocks',
+    name: 'Hidden Blocks',
+    platform: 'Android',
+    thumbnail: hiddenBlocksThumb,
+    policyUpdated: 'December 16, 2026',
+    policyGlance: [
+      { label: 'No accounts', detail: "You don't sign up or log in — nothing to link to your identity." },
+      { label: 'Progress stays on your phone', detail: 'Completed levels, XP and preferences live on your device only.' },
+      { label: 'Ads and crash reports', detail: 'Third-party SDKs (AdMob, Unity) collect standard ad and diagnostic data.' },
+      { label: 'Consent where required', detail: 'EEA, UK and Switzerland players get a Google consent dialog before personalised ads.' },
+    ],
+    policyMarkdown: hiddenBlocksPolicyMd,
+  },
   dhaara: {
     id: 'dhaara',
     name: 'Dhaara',
