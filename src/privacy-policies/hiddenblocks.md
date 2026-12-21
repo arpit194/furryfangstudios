@@ -40,11 +40,11 @@ You can stop all collection of information by the Application by uninstalling it
 
 ## Data Retention
 
-The Service Provider does not operate custom backend servers to store your personal data. Local game data remains on your device until you clear app data or uninstall the Application. Data collected by third-party providers (such as AdMob and Unity) is retained in accordance with their respective privacy policies. If you have any questions or data requests, please contact the Service Provider at [studio2dudes@gmail.com](mailto:studio2dudes@gmail.com) and they will respond within a reasonable time.
+The Service Provider does not operate custom backend servers to store your personal data. Local game data remains on your device until you clear app data or uninstall the Application. Data collected by third-party providers (such as AdMob and Unity) is retained in accordance with their respective privacy policies. If you have any questions or data requests, please contact the Service Provider at [furryfangstudios@gmail.com](mailto:furryfangstudios@gmail.com) and they will respond within a reasonable time.
 
 ## Children's Privacy
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13. The Application does not address anyone under the age of 13, and the Service Provider does not knowingly collect personally identifiable information from children under 13. If the Service Provider discovers that a child under 13 has provided personal information, it will immediately take steps to delete it. If you are a parent or guardian and you are aware that your child has provided personal information, please contact the Service Provider at [studio2dudes@gmail.com](mailto:studio2dudes@gmail.com) so they can take the necessary action.
+The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13. The Application does not address anyone under the age of 13, and the Service Provider does not knowingly collect personally identifiable information from children under 13. If the Service Provider discovers that a child under 13 has provided personal information, it will immediately take steps to delete it. If you are a parent or guardian and you are aware that your child has provided personal information, please contact the Service Provider at [furryfangstudios@gmail.com](mailto:furryfangstudios@gmail.com) so they can take the necessary action.
 
 ## Security
 
@@ -60,4 +60,4 @@ By using the Application, you consent to the processing of your information as s
 
 ## Contact Us
 
-If you have any questions regarding privacy while using the Application, or about our practices, please contact the Service Provider by email at [studio2dudes@gmail.com](mailto:studio2dudes@gmail.com).
+If you have any questions regarding privacy while using the Application, or about our practices, please contact the Service Provider by email at [furryfangstudios@gmail.com](mailto:furryfangstudios@gmail.com).

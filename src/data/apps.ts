@@ -1,3 +1,4 @@
+import wallRushPolicyMd from '../privacy-policies/wallrush.md?raw'
 import hiddenBlocksThumb from '../assets/hiddenblocks-icon.webp'
 import hiddenBlocksPolicyMd from '../privacy-policies/hiddenblocks.md?raw'
 import dhaaraThumb from '../assets/dhaara-icon.webp'
@@ -27,6 +28,19 @@ export interface AppInfo {
 }
 
 export const apps: Record<string, AppInfo> = {
+  wallrush: {
+    id: 'wallrush',
+    name: 'Wall Rush',
+    platform: 'Android',
+    policyUpdated: 'December 22, 2026',
+    policyGlance: [
+      { label: 'No accounts', detail: "You don't sign up or log in — nothing to link to your identity." },
+      { label: 'Progress stays on your phone', detail: 'Your game progress and settings live on your device only.' },
+      { label: 'Ads via Google AdMob', detail: 'Standard ad-serving data, with a consent dialog where the law requires it.' },
+      { label: 'Built with Unity', detail: 'The engine the app runs on, alongside any of its own enabled services.' },
+    ],
+    policyMarkdown: wallRushPolicyMd,
+  },
   hiddenblocks: {
     id: 'hiddenblocks',
     name: 'Hidden Blocks',
