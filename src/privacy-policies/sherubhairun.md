@@ -37,13 +37,17 @@ The game uses **Unity In-App Purchasing** to connect to Google Play. When it run
 
 Unity uses this to run the purchase service, avoid duplicate transactions and report sales to us. It is handled under [Unity's Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
+### Google Play: ratings
+
+After a good run, the game may ask Google Play to show its own rating card. Rating is optional. If you choose to rate or write a review, Google collects your rating and your words and publishes them on Google Play as a public review under your Google Play profile. During a closed test, Google shares them privately with us instead. The game itself does not see whether you rated it or what you wrote. Google handles this under [Google's Privacy Policy](https://policies.google.com/privacy).
+
 ### Google Play: app statistics
 
 Google Play gives every developer general statistics about their app, such as installs, crashes and freezes. Crash information comes from players who allow their device to share usage and diagnostics with Google. It does not tell us who you are.
 
 ## How Information Is Used and Shared
 
-We use the information above only to show and measure ads, process purchases, prevent fraud and keep the game working. We share it only with the services named on this page, or where the law requires it. Google and Unity may also use what they collect as described in their own policies. We do not sell your personal information. Google and Unity encrypt the data they collect while it is being sent.
+We use the information above only to show and measure ads, process purchases, let you rate the game, prevent fraud and keep the game working. We share it only with the services named on this page, or where the law requires it. Google and Unity may also use what they collect as described in their own policies. We do not sell your personal information. Google and Unity encrypt the data they collect while it is being sent.
 
 ## Your Choices
 
