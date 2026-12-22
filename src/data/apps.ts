@@ -1,3 +1,4 @@
+import sheruBhaiRunPolicyMd from '../privacy-policies/sherubhairun.md?raw'
 import wallRushPolicyMd from '../privacy-policies/wallrush.md?raw'
 import hiddenBlocksThumb from '../assets/hiddenblocks-icon.webp'
 import hiddenBlocksPolicyMd from '../privacy-policies/hiddenblocks.md?raw'
@@ -28,6 +29,19 @@ export interface AppInfo {
 }
 
 export const apps: Record<string, AppInfo> = {
+  sherubhairun: {
+    id: 'sherubhairun',
+    name: 'Sheru Bhai Run',
+    platform: 'Android',
+    policyUpdated: 'December 22, 2026',
+    policyGlance: [
+      { label: 'No accounts', detail: "You don't sign up or log in — nothing to link to your identity." },
+      { label: 'Progress stays on your phone', detail: 'Your scores, coins, outfits and settings live on your device only.' },
+      { label: 'Ads via Google AdMob', detail: 'Standard ad-serving data, with consent options where the law requires them.' },
+      { label: 'Purchases via Google Play', detail: 'We never see your card, UPI or bank details. Unity, which connects the game to Google Play, receives purchase and device details.' },
+    ],
+    policyMarkdown: sheruBhaiRunPolicyMd,
+  },
   wallrush: {
     id: 'wallrush',
     name: 'Wall Rush',
