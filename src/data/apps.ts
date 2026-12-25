@@ -33,11 +33,12 @@ export const apps: Record<string, AppInfo> = {
     id: 'sherubhairun',
     name: 'Sheru Bhai Run',
     platform: 'Android',
-    policyUpdated: 'December 22, 2026',
+    policyUpdated: 'December 25, 2026',
     policyGlance: [
       { label: 'No accounts', detail: "You don't sign up or log in — nothing to link to your identity." },
       { label: 'Progress stays on your phone', detail: 'Your scores, coins, outfits and settings live on your device only.' },
       { label: 'Ads via Google AdMob', detail: 'Standard ad-serving data, with consent options where the law requires them.' },
+      { label: 'Stats and crash reports via Firebase', detail: 'How the game is played and where it crashes, without your name or contact details.' },
       { label: 'Purchases via Google Play', detail: 'We never see your card, UPI or bank details. Unity, which connects the game to Google Play, receives purchase and device details.' },
     ],
     policyMarkdown: sheruBhaiRunPolicyMd,
