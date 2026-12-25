@@ -1,4 +1,4 @@
-Furry Fang Studios ("we", "us", "our") developed Sheru Bhai Run (com.furryfangstudios.sherubhairun), listed on Google Play as "Sheru Bhai: Running Game 3D", as a free game with ads and optional purchases, available on Android. This page explains what information is collected when you play, who receives it, and the choices you have.
+Furry Fang Studios ("we", "us", "our") developed Sheru Bhai Run (com.furryfangstudios.sherubhairun), listed on Google Play as "Sheru Bhai Run 3D Offline Game" (earlier "Sheru Bhai: Running Game 3D"), as a free game with ads and optional purchases, available on Android. This page explains what information is collected when you play, who receives it, and the choices you have.
 
 ## Information We Collect
 
